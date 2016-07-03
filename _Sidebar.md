@@ -1,1 +1,8 @@
-voce quer perder peso? esta se sentindo gordo?bom temos uma otima solução!Va ate a revendedora mais longe de voce e emagrece andando!Somente por 99999 reais!
+KK    KK
+KK   KK           MMMMMMMM            MMMMMMMMM
+KK  KK           MM      MM          MM       MM
+KKKK            MM        MM        MM         MM
+KK  KK         MM          MM      MM           MM
+KK    KK      MM            MM    MM             MM
+KK     KK    MM              MM  MM               MM
+KK      KK  MM                MMMM                 MM
