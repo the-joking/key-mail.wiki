@@ -1,5 +1,6 @@
-See Other matters:*
-*
-anonymity in key email*
-privacy*
-home page*
+#See Other matters:
+
+## 1. anonymity
+## 2. privacy
+## 3. home page
+
